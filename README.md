@@ -1,5 +1,10 @@
-This repository is for the project:"Action Transcript Prediction from Multi-Modal
-Environments using Vision-Language Models." from University of Bonn, Computer Science Institute VI, Center for Robotics.
+This is the code repository for the following publication:
+
+Yihao Wang, Raphael Memmesheimer, and Sven Behnke:
+LIAM: Multimodal Transformer for Language Instructions, Images, Actions and Semantic Maps
+at the 19th International Conference on Intelligent Autonomous Systems (IAS) in Genoa, Italy
+
+A preprint can be found on [arXiv](https://arxiv.org/abs/2503.12230) 
 
 ## Dataset and installation 
 
@@ -16,3 +21,15 @@ pretraining: All the pretraining and preprocessing code
 model: end-to-end model for generating action sequence
 
 dataset: Dataset for end-to-end training.
+
+
+### Reference:
+```
+@inproceedings{Wang2023LIAM,
+  title={LIAM: Multimodal Transformer for Language Instructions, Images, Actions and Semantic Maps},
+  author={Wang, Yihao and Memmesheimer, Raphael and Behnke, Sven},
+  conference={19th International Conference on Intelligent Autonomous Systems (IAS)},
+  year={2023},
+  location={Genoa, Italy}
+}
+```
